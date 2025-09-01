@@ -37,7 +37,7 @@ const chalk = require('chalk')
 const color = (text, color) => { return !color ? chalk.green(text) : chalk.keyword(color)(text) };
  
  //baner
-const banner = cfonts.render("Naufra| Bot| Base", {
+const banner = cfonts.render("asta bot| Bot| Base", {
   font: 'pallet',
   align: 'center',
   gradient: ["green","blue"]
@@ -97,7 +97,7 @@ if (horap >= '01' && horap <= '05') {
 
 
  //Configuraciones 
-var { creador, owner, Bot, JpgBot, API_KEY_NAUFRA } = require("./settings/settings.json");        
+var { creador, owner, Bot, JpgBot, API_KEY_ASTA BOT } = require("./settings/settings.json");        
 const prefixo = ['#','/','•','.','!','?','*']// @ Prefijos
 
 
@@ -119,7 +119,7 @@ return admins
 async function startProo() {
 console.log(banner.string)///banner.string
 console.log(
-color(`🔥 NaufraBot\nBase`,'aqua'))
+color(`🔥 ASTABot\nBase`,'aqua'))
 const {state,saveCreds}=await useMultiFileAuthState('./session')
 const msgRetryCounterCache = new NodeCache();
 const sock = makeWASocket({
@@ -160,10 +160,10 @@ if (!phoneNumber.startsWith('+')) {
       process.exit(0x0);
     }
   } else {
-    phoneNumber = await question(chalk.bgBlack(chalk.greenBright("𝙀𝙨𝙘𝙧𝙞𝙗𝙚 𝙩𝙪 𝙣𝙪𝙢𝙚𝙧𝙤 𝙙𝙚 𝙒𝙝𝙖𝙩𝙨𝘼𝙥𝙥 \n𝙈𝙖𝙨 𝙨𝙪 𝙘𝙤𝙙𝙞𝙜𝙤 𝙙𝙚 𝙥𝙖𝙞𝙨 \n𝙴𝙹𝙴𝙼𝙿𝙻𝙾 : +51999999999\n𝙀𝙎𝘾𝙍𝙄𝘽𝙀 𝙏𝙐 𝙉𝙐𝙈𝙀𝙍𝙊 : ")));
+    phoneNumber = await question(chalk.bgBlack(chalk.greenBright("𝙀𝙨𝙘𝙧𝙞𝙗𝙚 𝙩𝙪 𝙣𝙪𝙢𝙚𝙧𝙤 𝙙𝙚 𝙒𝙝𝙖𝙩𝙨𝘼𝙥𝙥 \n𝙈𝙖𝙨 𝙨𝙪 𝙘𝙤𝙙𝙞𝙜𝙤 𝙙𝙚 𝙥𝙖𝙞𝙨 \n𝙴𝙹𝙴𝙼𝙿𝙻𝙾 : +593999999\n𝙀𝙎𝘾𝙍𝙄𝘽𝙀 𝙏𝙐 𝙉𝙐𝙈𝙀𝙍𝙊 : ")));
     phoneNumber = phoneNumber.replace(/[^0-9]/g, '');
     if (!phoneNumber.startsWith('+')) {
-      console.log(chalk.bgBlack(chalk.redBright("𝙀𝙨𝙘𝙧𝙞𝙗𝙚 𝙩𝙪 𝙣𝙪𝙢𝙚𝙧𝙤 𝙙𝙚 𝙒𝙝𝙖𝙩𝙨𝘼𝙥𝙥 \n𝙈𝙖𝙨 𝙨𝙪 𝙘𝙤𝙙𝙞𝙜𝙤 𝙙𝙚 𝙥𝙖𝙞𝙨 \n𝙴𝙹𝙴𝙼𝙿𝙻𝙾 : +51999999999\n𝙀𝙎𝘾𝙍𝙄𝘽𝙀 𝙏𝙐 𝙉𝙐𝙈𝙀𝙍𝙊 : : ")));
+      console.log(chalk.bgBlack(chalk.redBright("𝙀𝙨𝙘𝙧𝙞𝙗𝙚 𝙩𝙪 𝙣𝙪𝙢𝙚𝙧𝙤 𝙙𝙚 𝙒𝙝𝙖𝙩𝙨𝘼𝙥𝙥 \n𝙈𝙖𝙨 𝙨𝙪 𝙘𝙤𝙙𝙞𝙜𝙤 𝙙𝙚 𝙥𝙖𝙞𝙨 \n𝙴𝙹𝙴𝙼𝙿𝙻𝙾 : +5939999999\n𝙀𝙎𝘾𝙍𝙄𝘽𝙀 𝙏𝙐 𝙉𝙐𝙈𝙀𝙍𝙊 : : ")));
       phoneNumber = await question(chalk.bgBlack(chalk.greenBright("𝙀𝙨𝙘𝙧𝙞𝙗𝙚 𝙩𝙪 𝙣𝙪𝙢𝙚𝙧𝙤 𝙙𝙚 𝙒𝙝𝙖𝙩𝙨𝘼𝙥𝙥 \n𝙈𝙖𝙨 𝙨𝙪 𝙘𝙤𝙙𝙞𝙜𝙤 𝙙𝙚 𝙥𝙖𝙞𝙨 \n𝙴𝙹𝙴𝙼𝙿𝙻𝙾 : +51999999999\n𝙀𝙎𝘾𝙍𝙄𝘽𝙀 𝙏𝙐 𝙉𝙐𝙈𝙀𝙍𝙊 : ")));
       phoneNumber = phoneNumber.replace(/[^0-9]/g, '');
       rl.close();
@@ -503,7 +503,7 @@ const runtime = function(seconds) {
   registro: `
 ╔════◇◆◇════╗
 💬 ❝ 𝑷𝒓𝒊𝒎𝒆𝒓𝒐 𝒅𝒆𝒃𝒆𝒔 𝒓𝒆𝒈𝒊𝒔𝒕𝒓𝒂𝒓𝒕𝒆 🤔 ¡𝑬𝒔 𝒇𝒂𝒄𝒊𝒍! 😄 ❞
-💬 ❝ 𝑬𝒔𝒄𝒓𝒊𝒃𝒆:  .𝒓𝒆𝒈 ❞
+💬 ❝ 𝑬𝒔𝒄𝒓𝒊𝒃𝒆:  #𝒓𝒆𝒈 ❞
 ╚════◇◆◇════╝
 `,
 
@@ -752,7 +752,7 @@ enviar(`💫 ¿𝙌𝙪𝙞𝙚𝙧𝙚𝙨 𝙪𝙣 𝙗𝙤𝙩 𝙘𝙤𝙢�
 
 *_________👑 𝘾𝙊𝙉𝙏𝙍𝘼𝙏𝙀 👑__________*
 [🔥] *Puedes contratar el bot directamente desde nuestra pagina web oficial*👇
-[💬] https://naufrabot.com/`);
+[💬] https://ASTA-BOT`);
 break
 
 case 'grupos':
@@ -770,8 +770,7 @@ enviar(`𝘾𝙖𝙣𝙖𝙡𝙚𝙨 𝙤𝙛𝙞𝙘𝙞𝙖𝙡𝙚𝙨 𝙥�
 🌐𝙄𝙣𝙛𝙤𝙧𝙢𝙖𝙘𝙞𝙤𝙣 
 🌐𝘼𝙘𝙩𝙪𝙖𝙡𝙞𝙯𝙖𝙘𝙞𝙤𝙣𝙚𝙨 𝙨𝙤𝙗𝙧𝙚 𝙚𝙡 𝙗𝙤𝙩
 
-*➫ YouTube* 
-https://youtube.com/@naufrazapp_bots?si=Ie89Ben9B1Mn-jOU
+*➫ YouTu
 
 *➫ Sitio web*
 https://naufrabot.com/
